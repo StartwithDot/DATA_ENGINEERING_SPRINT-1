@@ -32,4 +32,4 @@ CompanyIndustrialClassification VARCHAR
 
 -- Why every column is VARCHAR at this stage: We dont have any idea bout whats the datatype of each values , so we have to take a look into the datatype of each columns
 
-SELECT * FROM DE15_WEEEK2.BRONZE.RAW_MCA_KERALA;
+SELECT * FROM DE20_WEEK2.BRONZE.RAW_MCA_KERALA;

@@ -20,7 +20,9 @@ Company Registration date-> This is important because it tells us when the compa
 
 Registered Office Address-> it cant be null every company required an office address its helps  to identify the location 
 
-Company Status-> cant  be null it is required for to know wewhether the company is active or not for further analysis 
+Company Status-> cant  be null it is required for to know whether the company is active or not for further analysis 
+
+Listingstatus- > can be null
 
 Company State Code-> This is needed to identify the state in which the company is registered.
 
